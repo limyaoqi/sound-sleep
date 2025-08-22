@@ -1,0 +1,122 @@
+[
+  {
+    "id": "forest1",
+    "title": "Forest Ambience 1",
+    "category": "forest",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/forest/forest-1.mp3"
+  },
+  {
+    "id": "forest2",
+    "title": "Forest Ambience 2",
+    "category": "forest",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/forest/forest-2.mp3"
+  },
+  {
+    "id": "forest3",
+    "title": "Forest Atmosphere",
+    "category": "forest",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/forest/forest-3.mp3"
+  },
+  {
+    "id": "forest4",
+    "title": "Forest Nature",
+    "category": "forest",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/forest/forest-4.mp3"
+  },
+  {
+    "id": "forest5",
+    "title": "Forest Birds",
+    "category": "forest",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/forest/forest-5.mp3"
+  },
+  {
+    "id": "forest6",
+    "title": "Spring Forest",
+    "category": "forest",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/forest/forest-6.mp3"
+  },
+  {
+    "id": "rain1",
+    "title": "Calming Rain",
+    "category": "rain",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/rain/rain-1.mp3"
+  },
+  {
+    "id": "rain2",
+    "title": "Rain Sounds 1",
+    "category": "rain",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/rain/rain-2.mp3"
+  },
+  {
+    "id": "rain3",
+    "title": "Rain Sounds 2",
+    "category": "rain",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/rain/rain-3.mp3"
+  },
+  {
+    "id": "rain4",
+    "title": "Gentle Rain",
+    "category": "rain",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/rain/rain-4.mp3"
+  },
+  {
+    "id": "rain5",
+    "title": "Light Rain",
+    "category": "rain",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/rain/rain-5.mp3"
+  },
+  {
+    "id": "rain6",
+    "title": "Rain on Leaves",
+    "category": "rain",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/rain/rain-6.mp3"
+  },
+  {
+    "id": "rain7",
+    "title": "Rain Soundscape",
+    "category": "rain",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/rain/rain-7.mp3"
+  },
+  {
+    "id": "waves1",
+    "title": "Ocean Beach Waves",
+    "category": "waves",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/waves/waves-1.mp3"
+  },
+  {
+    "id": "waves2",
+    "title": "Ocean Waves 1",
+    "category": "waves",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/waves/waves-2.mp3"
+  },
+  {
+    "id": "waves3",
+    "title": "Ocean Waves 2",
+    "category": "waves",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/waves/waves-3.mp3"
+  },
+  {
+    "id": "waves4",
+    "title": "Ocean Waves 3",
+    "category": "waves",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/waves/waves-4.mp3"
+  },
+  {
+    "id": "waves5",
+    "title": "Ocean Waves 4",
+    "category": "waves",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/waves/waves-5.mp3"
+  },
+  {
+    "id": "waves6",
+    "title": "Ocean Wave Sounds",
+    "category": "waves",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/waves/waves-6.mp3"
+  },
+  {
+    "id": "waves7",
+    "title": "Soothing Ocean Waves",
+    "category": "waves",
+    "url": "https://limyaoqi.github.io/sound-sleep/audio/waves/waves-7.mp3"
+  }
+]
